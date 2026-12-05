@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-05T23:39:39.557Z",
+  "slug": "gardencourtbrasserie",
+  "name": "Garden Court Restaurant",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Restaurants",
+    "niche": "restaurants",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+64800808999",
+    "email": "gardencourtbrasserie@gmail.com",
+    "address": "189 Deans Ave, Christchurch"
+  },
+  "social": {},
+  "about": {
+    "overview": "Located inside Chateau on the Park, a DoubleTree by Hilton, The Garden Court Brasserie offers a unique dining experience in a stunning garden setting.",
+    "tagline": "Reviews",
+    "services": [
+      "BREAKFAST",
+      "LUNCH",
+      "EXPRESS LUNCH",
+      "DINNER",
+      "DESSERT",
+      "HIGH TEA"
+    ]
+  },
+  "before": {
+    "url": "https://gardencourtbrasserie.co.nz",
+    "domain": "gardencourtbrasserie.co.nz",
+    "finalUrl": "https://gardencourtbrasserie.co.nz/",
+    "title": "Garden Court Brasserie",
+    "pages": 11,
+    "score": 37,
+    "assessedAt": "2026-12-05T11:18:43.031Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "16 of 17 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/garden-court-restaurant/",
+    "repoUrl": "https://github.com/tova-studio/garden-court-restaurant",
+    "generator": "claude",
+    "accent": "#d68f29",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-05T23:39:39.557Z"
+  }
+}
